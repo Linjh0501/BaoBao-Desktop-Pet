@@ -43,7 +43,7 @@
 
 ## 开发与授权
 
-- **独立开发**　[Linjh0501](https://github.com/Linjh0501)
+- **独立开发**　[Linjh0501](https://github.com/Linjh0501)（抖音 [Linnnnn➕](https://www.douyin.com/user/MS4wLjABAAAAz28s2k71pKgBPdwFrIRZHwNMPVHnLS1uH6atc2yyta8)）
 - **IP 归属及形象授权**　[豹儿是湖豹！](https://www.douyin.com/user/MS4wLjABAAAAq996hqU3pserJhYJuHxWDSg8c5L1sVrL_0MnFRAhvPYCe5-IMz0cqNcWSRbzIpiJ)
 
 「豹儿」IP 归抖音账号「豹儿是湖豹！」所有，本桌宠使用该角色形象已获授权。
