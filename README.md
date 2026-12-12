@@ -5,7 +5,7 @@
 > **应版权方要求，GitHub 不直接提供桌宠程序下载。** 本页展示玩法、领取说明和版本更新。[查看领取方式](#怎么领取)
 
 <p align="center">
-  <a href="docs/guide/01.jpg"><img src="docs/guide/01.jpg" width="48%" alt="蓝天草坡的电脑桌面上，豹儿把两只前鳍搭在记事本窗口上"></a>
+  <a href="docs/guide/01.jpg"><img src="docs/guide/01.jpg" width="48%" alt="蓝天草坡的电脑桌面上，豹儿从记事本窗口后面探出头"></a>
   <a href="docs/guide/02.jpg"><img src="docs/guide/02.jpg" width="48%" alt="点击水窝里的豹儿让它出水，拖动可以换位置"></a>
 </p>
 
@@ -26,15 +26,15 @@
 
 ## 怎么领取
 
-打开开发者的抖音主页 **[Linnnnn➕](https://www.douyin.com/user/MS4wLjABAAAAz28s2k71pKgBPdwFrIRZHwNMPVHnLS1uH6atc2yyta8)**，任选一种方式领取。
+在抖音任选一种方式领取。
 
-- **私信我**，发一句「想领取豹儿 3.0」就好。
-- **进我的抖音粉丝群**，查看群里的领取说明。
+- **私信开发者**　打开 [Linnnnn➕](https://www.douyin.com/user/MS4wLjABAAAAz28s2k71pKgBPdwFrIRZHwNMPVHnLS1uH6atc2yyta8)，点「私信」，发一句「想领取豹儿 3.0」就好。
+- **加入原作者的粉丝群**　打开 [豹儿是湖豹！](https://www.douyin.com/user/MS4wLjABAAAAq996hqU3pserJhYJuHxWDSg8c5L1sVrL_0MnFRAhvPYCe5-IMz0cqNcWSRbzIpiJ) 的抖音主页，加入粉丝群后查看领取说明。
 
 从 GitHub 的 **Code** 或 **Source code** 获取的归档不含桌宠程序。喜欢豹儿的话，欢迎点个 Star，方便回来看看更新。
 
 <p align="center">
-  <a href="docs/guide/05.jpg"><img src="docs/guide/05.jpg" width="48%" alt="到开发者抖音主页私信或进粉丝群查看领取说明"></a>
+  <a href="docs/guide/05.jpg"><img src="docs/guide/05.jpg" width="48%" alt="私信开发者 Linnnnn➕，或加入原作者「豹儿是湖豹！」的抖音粉丝群查看领取说明"></a>
   <a href="docs/guide/06.jpg"><img src="docs/guide/06.jpg" width="48%" alt="退出旧版，完整解压到固定文件夹，双击 BaoBao.exe"></a>
 </p>
 
@@ -60,11 +60,11 @@
 <details>
 <summary>核对含快捷方式工具的 3.0 整合包</summary>
 
-`BaoBao-3.0-Windows-x64-Shortcut.zip`（13,469,349 字节）
+`BaoBao-3.0-Windows-x64-Shortcut.zip`（13,469,433 字节）
 
 SHA-256
 
-`d04d2198eaec3e167986967f56085f3bdbf41eaaeddf092f8c319bf40625d907`
+`c97380d4811ecf8c3848c15cf9b2b5aa198fd9ea679ddfb4260972f1d5d24859`
 
 解压后可对照 `SHA256.txt` 核对其余 5 个文件。
 
@@ -79,6 +79,6 @@ SHA-256
 
 ## 使用与分享
 
-想让朋友也养一只？**请只分享[项目主页](https://github.com/Linjh0501/BaoBao-Desktop-Pet)**，让朋友自己私信开发者或进粉丝群领取。请勿转发或公开网盘链接及提取码。
+想让朋友也养一只？**请只分享[项目主页](https://github.com/Linjh0501/BaoBao-Desktop-Pet)**，让朋友自己私信开发者，或加入原作者的抖音粉丝群领取。请勿转发或公开网盘链接及提取码。
 
 本桌宠仅供领取者本人非商业使用。禁止二次修改、提取素材另用、商用、转售、付费捆绑或用于宣传推广。即使免费，也禁止私发、群发、重新上传、网盘转存分享、重新打包或以其他方式分发程序及压缩包。
